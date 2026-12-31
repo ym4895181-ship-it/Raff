@@ -7,6 +7,7 @@ let toastTimer;
 
 function applyLanguage() {
   document.documentElement.lang = currentLanguage;
+
   document.documentElement.dir =
     currentLanguage === "ar" ? "rtl" : "ltr";
 
@@ -16,6 +17,9 @@ function applyLanguage() {
   document.querySelectorAll("[data-ar]").forEach(element => {
     element.textContent = element.dataset[currentLanguage];
   });
+
+  document.title =
+    currentLanguage === "ar" ? "رف" : "Raff";
 
   localStorage.setItem("raff_language", currentLanguage);
 }
@@ -56,7 +60,7 @@ function openLibrary(event, url) {
   window.open(url, "_blank", "noopener,noreferrer");
 }
 
-// ضع روابط المواقع المنشورة هنا.
+// روابط المكتبات
 const sadaURL = "";
 const wasfaURL = "https://wasfha-xbe3.vercel.app/";
 
@@ -68,4 +72,5 @@ document.getElementById("wasfaLink").addEventListener("click", event => {
   openLibrary(event, wasfaURL);
 });
 
+// تشغيل اللغة المحفوظة
 applyLanguage();
