@@ -61,7 +61,7 @@ function openLibrary(event, url) {
 }
 
 // روابط المكتبات
-const sadaURL = "";
+const sadaURL = "https://sada-phi-three.vercel.app/";
 const wasfaURL = "https://wasfha-xbe3.vercel.app/";
 
 document.getElementById("sadaLink").addEventListener("click", event => {
